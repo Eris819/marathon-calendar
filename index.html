@@ -17,7 +17,8 @@ header .sub { color: #94a3b8; font-size: 14px; }
 .toolbar input, .toolbar select, .toolbar button { padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; font-size: 14px; background: #fff; }
 .toolbar button { cursor: pointer; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
-.card { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 2px 10px rgba(15,23,42,.08); display: flex; flex-direction: column; }
+.card { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 2px 10px rgba(15,23,42,.08); display: flex; flex-direction: column; cursor: pointer; transition: transform .15s ease, box-shadow .15s ease; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(15,23,42,.14); }
 .poster { height: 170px; background: linear-gradient(135deg,#1d4ed8,#0ea5e9); position: relative; overflow: hidden; }
 .poster img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .badge { position: absolute; left: 12px; top: 12px; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: bold; color: #fff; background: rgba(15,23,42,.75); }
@@ -36,6 +37,21 @@ header .sub { color: #94a3b8; font-size: 14px; }
 .dist { font-size: 13px; color: #0f766e; font-weight: bold; }
 .empty { grid-column: 1 / -1; text-align: center; color: var(--muted); padding: 60px 0; }
 footer { text-align: center; color: var(--muted); font-size: 12px; padding: 30px 16px 40px; line-height: 1.9; }
+.cta { display: block; margin-top: 10px; padding: 9px 14px; background: #2563eb; color: #fff; border-radius: 8px; text-decoration: none; font-size: 14px; font-weight: bold; text-align: center; }
+.cta:hover { background: #1d4ed8; }
+.modal-mask { position: fixed; left: 0; top: 0; right: 0; bottom: 0; background: rgba(15,23,42,.62); display: none; align-items: flex-start; justify-content: center; padding: 28px 16px; overflow-y: auto; z-index: 100; }
+.modal-mask.show { display: flex; }
+.modal { background: #fff; border-radius: 16px; max-width: 640px; width: 100%; overflow: hidden; position: relative; box-shadow: 0 20px 60px rgba(0,0,0,.3); }
+.modal-close { position: absolute; top: 10px; right: 12px; width: 36px; height: 36px; border: none; border-radius: 50%; background: rgba(15,23,42,.7); color: #fff; font-size: 24px; line-height: 36px; cursor: pointer; z-index: 2; }
+.modal-poster { height: 250px; background: #0f172a; }
+.modal-poster img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.modal-body { padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px; }
+.modal-title { font-size: 21px; font-weight: bold; padding-right: 36px; line-height: 1.4; }
+.modal-body .meta { font-size: 15px; line-height: 1.8; }
+.modal-body .tags { margin-top: 2px; }
+.modal-links { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 6px; }
+.modal-links .cta { display: inline-block; margin-top: 0; flex: 1; min-width: 180px; }
+.map-link { font-size: 14px; color: #2563eb; text-decoration: none; padding: 9px 12px; border: 1px solid #bfdbfe; border-radius: 8px; background: #eff6ff; }
 </style>
 </head>
 <body>
@@ -77,6 +93,25 @@ footer { text-align: center; color: var(--muted); font-size: 12px; padding: 30px
 <a href="https://github.com/Eris819/marathon-calendar/issues" target="_blank" rel="noopener" style="color:#2563eb;">点这里反馈</a> ·
 <a href="https://github.com/Eris819/marathon-calendar" target="_blank" rel="noopener" style="color:#2563eb;">项目源码</a>
 </footer>
+<div id="modal" class="modal-mask" onclick="if (event.target === this) closeDetail()">
+<div class="modal">
+<button class="modal-close" onclick="closeDetail()" title="关闭">×</button>
+<div class="modal-poster"><img id="m-poster" alt=""></div>
+<div class="modal-body">
+<div class="modal-title" id="m-title"></div>
+<div class="tags" id="m-tags"></div>
+<div class="meta" id="m-info"></div>
+<div class="meta" id="m-reg"></div>
+<div class="meta" id="m-fee"></div>
+<div class="meta" id="m-dist"></div>
+<div class="meta" id="m-src" style="font-size:12px;color:#94a3b8;"></div>
+<div class="modal-links">
+<a id="m-link" class="cta" target="_blank" rel="noopener">前往官方页面查看详情 / 报名 →</a>
+<a id="m-map" class="map-link" target="_blank" rel="noopener">在地图中查看</a>
+</div>
+</div>
+</div>
+</div>
 <script src="data.js"></script>
 <script>
 // ===== 出发地：宁波大学主校区（江北区风华路 818 号）=====
@@ -194,7 +229,7 @@ var d = daysTo(x.race_date);
 var tags = "";
 for (var j = 0; j < x.distances.length; j++) tags += '<span class="tag">' + x.distances[j] + '</span>';
 if (x.grade) tags += '<span class="tag" style="background:#fef3c7;color:#92400e;">' + (x.grade.length <= 1 ? x.grade + ' 类赛事' : x.grade) + '</span>';
-html += '<div class="card">'
+var ri = RACES.indexOf(x); html += '<div class="card" data-i="' + ri + '">'
 + '<div class="poster"><img src="' + img + '" alt="' + x.name + '" onerror="this.onerror=null;this.src=\'' + placeholder(x.name) + '\'">'
 + '<span class="badge ' + x._status.code + '">' + x._status.label + '</span></div>'
 + '<div class="body">'
@@ -206,7 +241,7 @@ html += '<div class="card">'
 + (x._dist === null ? '' : '<div class="dist">🚗 距宁波大学约 ' + x._dist.toFixed(0) + ' km（直线距离）</div>')
 + '<div class="tags">' + tags + '</div>'
 + '<div class="meta" style="font-size:12px;color:#94a3b8;">来源：' + x.source + (x.updated_at ? ' · 更新于 ' + x.updated_at : '') + (x.demo ? '<span class="badge demo">示例</span>' : '') + '</div>'
-+ '</div></div>';
++ '<a class="cta" href="' + (x.official_url || '#') + '" target="_blank" rel="noopener" onclick="event.stopPropagation()">查看详情 / 去报名 →</a>' + '</div></div>';
 }
 document.getElementById("list").innerHTML = html || '<div class="empty">没有符合条件的赛事</div>';
 }
@@ -221,8 +256,61 @@ render();
 alert("定位失败：需要允许定位权限（本地双击打开的文件可能不支持定位）");
 });
 }
+function openDetail(r) {
+if (!r) return;
+var st = statusOf(r);
+var img = r.poster ? r.poster : placeholder(r.name);
+var mp = document.getElementById("m-poster");
+mp.onerror = function () { mp.onerror = null; mp.src = placeholder(r.name); };
+mp.src = img;
+mp.alt = r.name;
+document.getElementById("m-title").textContent = r.name;
+var stColor = { open: "#16a34a", soon: "#d97706", closed: "#64748b", ended: "#475569", info: "#0ea5e9" }[st.code] || "#64748b";
+var tags = '<span class="tag" style="background:' + stColor + ';color:#fff;">' + st.label + '</span>';
+for (var j = 0; j < r.distances.length; j++) tags += '<span class="tag">' + r.distances[j] + '</span>';
+if (r.grade) tags += '<span class="tag" style="background:#fef3c7;color:#92400e;">' + (r.grade.length <= 1 ? r.grade + ' 类赛事' : r.grade) + '</span>';
+document.getElementById("m-tags").innerHTML = tags;
+var d = daysTo(r.race_date);
+document.getElementById("m-info").innerHTML = '📍 <b>' + r.province + ' · ' + r.city + '</b><br>' + (r.venue || '具体地点以官方为准') + '<br>🗓 开赛：<b>' + r.race_date + '</b>' + (d > 0 ? '（还有 ' + d + ' 天）' : (d === 0 ? '（就是今天）' : '（已结束）'));
+var regText = (r.reg_open && r.reg_close) ? (r.reg_open + ' 至 ' + r.reg_close) : (r.reg_close ? ('截止 ' + r.reg_close) : '以官方公告为准');
+document.getElementById("m-reg").innerHTML = '📝 报名：' + regText;
+document.getElementById("m-fee").innerHTML = '💰 报名费：<b>' + (r.fee ? '¥' + r.fee + ' 起' : '以官方为准') + '</b>' + (r.ballot ? '　🎲 需抽签' : '');
+var dist = distOf(r);
+document.getElementById("m-dist").innerHTML = '🚗 距宁波大学：' + (dist === null ? '该城市暂未收录坐标，无法估算' : dist.toFixed(0) + ' km（直线距离）');
+document.getElementById("m-src").innerHTML = '来源：' + r.source + (r.updated_at ? ' · 更新于 ' + r.updated_at : '');
+var link = document.getElementById("m-link");
+if (r.official_url) { link.href = r.official_url; link.style.display = "inline-block"; } else { link.style.display = "none"; }
+var mapQ = [r.province, r.city, (r.venue && r.venue.indexOf("具体地点") < 0) ? r.venue : ""].filter(Boolean).join(" ");
+var mapEl = document.getElementById("m-map");
+if (mapQ) { mapEl.href = "https://uri.amap.com/search?keyword=" + encodeURIComponent(mapQ); mapEl.style.display = "inline-block"; } else { mapEl.style.display = "none"; }
+document.getElementById("modal").classList.add("show");
+document.body.style.overflow = "hidden";
+try { history.replaceState(null, "", "#race=" + encodeURIComponent(r.name + "|" + r.race_date)); } catch (e) {}
+}
+function closeDetail() {
+document.getElementById("modal").classList.remove("show");
+document.body.style.overflow = "";
+try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+}
+function openFromHash() {
+if (location.hash.indexOf("#race=") !== 0) return;
+var key = decodeURIComponent(location.hash.slice(6));
+for (var i = 0; i < RACES.length; i++) {
+if (RACES[i].name + "|" + RACES[i].race_date === key) { openDetail(RACES[i]); return; }
+}
+}
+document.getElementById("list").addEventListener("click", function (e) {
+if (e.target.closest("a")) return;
+var card = e.target.closest(".card");
+if (!card) return;
+var idx = parseInt(card.getAttribute("data-i"), 10);
+if (!isNaN(idx) && RACES[idx]) openDetail(RACES[idx]);
+});
+document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDetail(); });
+window.addEventListener("hashchange", openFromHash);
 // ===== 启动 =====
 render();
+openFromHash();
 // 如果通过 http 服务或网站访问，并且同目录有 data.json，则用采集到的真实数据覆盖示例数据
 if (location.protocol.indexOf("http") === 0) {
 fetch("data.json", { cache: "no-store" }).then(function (res) {
