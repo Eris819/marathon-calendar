@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>马拉松赛事日历 · 从宁波大学出发</title>
+<style>
+:root { --blue:#2563eb; --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --bg:#f1f5f9; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; background: var(--bg); color: var(--ink); }
+header { background: #0f172a; color: #fff; padding: 24px 20px; }
+.wrap { max-width: 1180px; margin: 0 auto; }
+header h1 { margin: 0 0 6px; font-size: 24px; }
+header .sub { color: #94a3b8; font-size: 14px; }
+.today { display: inline-block; margin-top: 10px; background: rgba(255,255,255,.1); padding: 6px 12px; border-radius: 999px; font-size: 14px; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 20px auto; }
+.toolbar input, .toolbar select, .toolbar button { padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; font-size: 14px; background: #fff; }
+.toolbar button { cursor: pointer; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+.card { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 2px 10px rgba(15,23,42,.08); display: flex; flex-direction: column; }
+.poster { height: 170px; background: linear-gradient(135deg,#1d4ed8,#0ea5e9); position: relative; overflow: hidden; }
+.poster img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.badge { position: absolute; left: 12px; top: 12px; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: bold; color: #fff; background: rgba(15,23,42,.75); }
+.badge.open { background: #16a34a; }
+.badge.soon { background: #d97706; }
+.badge.closed { background: #64748b; }
+.badge.ended { background: #475569; }
+.badge.info { background: #0ea5e9; }
+.badge.demo { position: static; display: inline-block; background: #fef3c7; color: #92400e; margin-left: 4px; }
+.body { padding: 16px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
+.title { font-size: 17px; font-weight: bold; margin: 0; }
+.meta { font-size: 14px; color: #334155; line-height: 1.6; }
+.meta b { color: var(--ink); }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag { font-size: 12px; background: #eff6ff; color: #1d4ed8; padding: 2px 8px; border-radius: 6px; }
+.dist { font-size: 13px; color: #0f766e; font-weight: bold; }
+.empty { grid-column: 1 / -1; text-align: center; color: var(--muted); padding: 60px 0; }
+footer { text-align: center; color: var(--muted); font-size: 12px; padding: 30px 16px 40px; line-height: 1.9; }
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<h1>🏃 马拉松赛事日历</h1>
+<div class="sub" id="subtitle">出发地：宁波大学（浙江宁波江北区） · 按开赛日期排序 · 当前为示例数据</div>
+<div class="today" id="today"></div>
+</div>
+</header>
+<div class="wrap">
+<div class="toolbar">
+<input id="kw" placeholder="搜索赛事 / 城市 / 省份" oninput="render()">
+<select id="status" onchange="render()">
+<option value="all">全部状态</option>
+<option value="open">报名中</option>
+<option value="soon">即将开始</option>
+<option value="closed">已截止</option>
+<option value="ended">已结束</option>
+</select>
+<select id="sort" onchange="render()">
+<option value="date">按开赛时间</option>
+<option value="dist">按离我距离</option>
+<option value="regclose">按报名截止时间</option>
+</select>
+<select id="range" onchange="render()">
+<option value="0">不限距离</option>
+<option value="200">200 km 内</option>
+<option value="500">500 km 内</option>
+<option value="1000">1000 km 内</option>
+</select>
+<button onclick="useMyLocation()">📍 用我的实时定位</button>
+</div>
+<div id="list" class="grid"></div>
+</div>
+<footer>
+数据来源参考：中国马拉松（runchina.org.cn）、中国马拉松赛事大全（chinamarathon.com）、最酷（reg.zuicool.com）、PB 马拉松（pbrun.run）、浙江省马拉松及路跑协会（zjim.org）、中国田径协会（athletics.org.cn）。<br>
+本页是学习项目，目前展示的是示例数据（非真实报名信息）；所有报名时间、费用请以各赛事官方公告为准。
+</footer>
+<script src="data.js"></script>
+<script>
+// ===== 出发地：宁波大学主校区（江北区风华路 818 号）=====
+var ME = { lat: 29.9003, lng: 121.5720 };
+// ===== 城市坐标表（近似市中心坐标，用于估算直线距离，可自行增补）=====
+var CITY = {
+"北京":[39.9042,116.4074], "上海":[31.2304,121.4737], "天津":[39.3434,117.3616], "重庆":[29.5630,106.5516],
+"杭州":[30.2741,120.1551], "宁波":[29.8683,121.5440], "温州":[27.9938,120.6994], "绍兴":[30.0303,120.5802],
+"嘉兴":[30.7469,120.7555], "湖州":[30.8943,120.0868], "金华":[29.0791,119.6474], "衢州":[28.9359,118.8742],
+"舟山":[29.9853,122.2072], "台州":[28.6564,121.4208], "丽水":[28.4676,119.9229],
+"南京":[32.0603,118.7969], "苏州":[31.2990,120.5853], "无锡":[31.4912,120.3119], "常州":[31.8107,119.9741],
+"扬州":[32.3942,119.4129], "徐州":[34.2044,117.2858], "合肥":[31.8206,117.2272], "福州":[26.0745,119.2965],
+"厦门":[24.4798,118.0894], "南昌":[28.6820,115.8579], "济南":[36.6512,117.1201], "青岛":[36.0671,120.3826],
+"郑州":[34.7466,113.6254], "武汉":[30.5928,114.3055], "长沙":[28.2282,112.9388], "广州":[23.1291,113.2644],
+"深圳":[22.5431,114.0579], "成都":[30.5728,104.0668], "贵阳":[26.6470,106.6302], "昆明":[24.8801,102.8329],
+"西安":[34.3416,108.9398], "兰州":[36.0611,103.8343], "大连":[38.9140,121.6147], "沈阳":[41.8057,123.4315],
+"长春":[43.8171,125.3235], "哈尔滨":[45.8038,126.5349], "石家庄":[38.0428,114.5149], "太原":[37.8706,112.5489],
+"南宁":[22.8170,108.3665], "海口":[20.0440,110.1999], "三亚":[18.2528,109.5119], "拉萨":[29.6520,91.1721],
+"银川":[38.4872,106.2309], "西宁":[36.6171,101.7782], "乌鲁木齐":[43.8256,87.6168], "呼和浩特":[40.8424,111.7500], "梅州":[24.2886,116.1226], "惠州":[23.1118,114.4161], "河源":[23.7436,114.7004], "东莞":[23.0207,113.7518], "玉林":[22.6540,110.1640], "雅安":[29.9802,103.0133], "珠海":[22.2707,113.5767], "眉山":[30.0754,103.8485], "阳江":[21.8579,111.9822], "汕头":[23.3541,116.6819], "江门":[22.5787,113.0819], "莆田":[25.4541,119.0078], "中山":[22.5176,113.3928], "儋州":[19.5211,109.5809], "常德":[29.0316,111.6985], "黄冈":[30.4537,114.8724], "安康":[32.6849,109.0293], "河池":[24.6929,108.0853], "佛山":[23.0215,113.1214], "肇庆":[23.0469,112.4651], "清远":[23.6820,113.0561], "韶关":[24.8103,113.5975], "茂名":[21.6631,110.9254], "湛江":[21.2713,110.3594], "揭阳":[23.5498,116.3728], "潮州":[23.6567,116.6226], "汕尾":[22.7862,115.3756], "云浮":[22.9153,112.0444], "三明":[26.2634,117.6390], "泉州":[24.8741,118.6757], "漳州":[24.5130,117.6471], "龙岩":[25.0751,117.0173], "南平":[26.6413,118.1777], "宁德":[26.6656,119.5477], "桂林":[25.2736,110.2900], "柳州":[24.3264,109.4281], "北海":[21.4813,109.1202], "钦州":[21.9797,108.6541], "防城港":[21.6868,108.3547], "贵港":[23.1115,109.5986], "百色":[23.9022,106.6185], "贺州":[24.4038,111.5669], "来宾":[23.7338,109.2213], "崇左":[22.3767,107.3643], "梧州":[23.4767,111.2790], "琼海":[19.2584,110.4746], "万宁":[18.7953,110.3895], "文昌":[19.5433,110.7976]
+};
+// ===== 赛事数据（当前为示例；以后由 collect.py 生成 data.json 覆盖）=====
+var DEMO_RACES = [
+{ name:"2027 厦门马拉松", province:"福建", city:"厦门", venue:"厦门国际会展中心", race_date:"2027-01-10", reg_open:"2026-10-01", reg_close:"2026-11-15", fee:200, distances:["全程"], ballot:true, poster:"", official_url:"https://www.runchina.org.cn", source:"中国马拉松", demo:true },
+{ name:"2027 无锡马拉松", province:"江苏", city:"无锡", venue:"无锡太湖大道", race_date:"2027-03-14", reg_open:"2026-12-10", reg_close:"2026-12-25", fee:200, distances:["全程","半程"], ballot:true, poster:"", official_url:"https://chinamarathon.com", source:"中国马拉松赛事大全", demo:true },
+{ name:"2027 苏州金鸡湖半程马拉松", province:"江苏", city:"苏州", venue:"苏州工业园区", race_date:"2027-03-07", reg_open:"2026-12-01", reg_close:"2026-12-31", fee:150, distances:["半程","迷你跑"], ballot:false, poster:"", official_url:"https://reg.zuicool.com", source:"最酷", demo:true },
+{ name:"2027 武汉马拉松", province:"湖北", city:"武汉", venue:"汉口江滩", race_date:"2027-03-21", reg_open:"2026-12-20", reg_close:"2027-01-15", fee:180, distances:["全程","半程","13公里"], ballot:true, poster:"", official_url:"https://www.runchina.org.cn", source:"中国马拉松", demo:true },
+{ name:"2027 北京半程马拉松", province:"北京", city:"北京", venue:"天安门广场—奥林匹克公园", race_date:"2027-04-11", reg_open:"2027-01-15", reg_close:"2027-02-15", fee:120, distances:["半程"], ballot:true, poster:"", official_url:"https://athletics.org.cn", source:"中国田径协会", demo:true },
+{ name:"2027 宁波马拉松", province:"浙江", city:"宁波", venue:"宁波三江口", race_date:"2027-04-18", reg_open:"2027-01-05", reg_close:"2027-02-20", fee:150, distances:["全程","半程","迷你跑"], ballot:false, poster:"", official_url:"https://wap.zjim.org", source:"浙江省马拉松及路跑协会", demo:true },
+{ name:"2027 上海半程马拉松", province:"上海", city:"上海", venue:"浦东陆家嘴", race_date:"2027-04-25", reg_open:"2027-01-10", reg_close:"2027-02-10", fee:160, distances:["半程"], ballot:true, poster:"", official_url:"https://reg.zuicool.com", source:"最酷", demo:true },
+{ name:"2027 兰州马拉松", province:"甘肃", city:"兰州", venue:"兰州黄河风情线", race_date:"2027-06-13", reg_open:"2027-03-01", reg_close:"2027-04-10", fee:150, distances:["全程","半程"], ballot:true, poster:"", official_url:"https://www.runchina.org.cn", source:"中国马拉松", demo:true },
+{ name:"2027 贵阳马拉松", province:"贵州", city:"贵阳", venue:"贵阳观山湖区", race_date:"2027-07-18", reg_open:"2027-05-01", reg_close:"2027-06-10", fee:150, distances:["全程","半程","迷你跑"], ballot:false, poster:"", official_url:"https://www.pbrun.run", source:"PB 马拉松", demo:true },
+{ name:"2027 太原马拉松", province:"山西", city:"太原", venue:"太原长风商务区", race_date:"2027-09-12", reg_open:"2027-07-01", reg_close:"2027-08-10", fee:150, distances:["全程","半程"], ballot:false, poster:"", official_url:"https://www.runchina.org.cn", source:"中国马拉松", demo:true },
+{ name:"2027 成都马拉松", province:"四川", city:"成都", venue:"天府广场", race_date:"2027-10-24", reg_open:"2027-08-01", reg_close:"2027-09-10", fee:200, distances:["全程","半程"], ballot:true, poster:"", official_url:"https://chinamarathon.com", source:"中国马拉松赛事大全", demo:true },
+{ name:"2027 杭州马拉松", province:"浙江", city:"杭州", venue:"黄龙体育中心", race_date:"2027-11-07", reg_open:"2027-08-15", reg_close:"2027-09-10", fee:200, distances:["全程","半程","健康跑"], ballot:true, poster:"", official_url:"https://wap.zjim.org", source:"浙江省马拉松及路跑协会", demo:true },
+{ name:"2027 绍兴马拉松", province:"浙江", city:"绍兴", venue:"绍兴奥体中心", race_date:"2027-11-14", reg_open:"2027-09-10", reg_close:"2027-10-15", fee:150, distances:["全程","半程","迷你跑"], ballot:false, poster:"", official_url:"https://wap.zjim.org", source:"浙江省马拉松及路跑协会", demo:true },
+{ name:"2027 广州马拉松", province:"广东", city:"广州", venue:"天河体育中心", race_date:"2027-12-05", reg_open:"2027-09-01", reg_close:"2027-10-10", fee:200, distances:["全程","半程"], ballot:true, poster:"", official_url:"https://www.runchina.org.cn", source:"中国马拉松", demo:true },
+{ name:"2027 深圳马拉松", province:"广东", city:"深圳", venue:"深圳市民中心", race_date:"2027-12-12", reg_open:"2027-09-20", reg_close:"2027-10-31", fee:200, distances:["全程","半程"], ballot:true, poster:"", official_url:"https://www.pbrun.run", source:"PB 马拉松", demo:true }
+];
+var RACES = (typeof RACE_DATA !== "undefined" && Array.isArray(RACE_DATA) && RACE_DATA.length > 0) ? RACE_DATA : DEMO_RACES;
+var USING_REAL = (RACES !== DEMO_RACES);
+// ===== 工具函数 =====
+function pad2(n) { return n < 10 ? "0" + n : "" + n; }
+function localISO(d) { return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()); }
+var NOW = new Date();
+var TODAY = localISO(NOW);
+function todayText() {
+var w = ["日","一","二","三","四","五","六"][NOW.getDay()];
+return "今天是 " + NOW.getFullYear() + " 年 " + (NOW.getMonth() + 1) + " 月 " + NOW.getDate() + " 日 · 星期" + w + " · 共 " + RACES.length + " 场赛事";
+}
+function daysTo(dateStr) {
+var p = dateStr.split("-");
+var target = new Date(+p[0], +p[1] - 1, +p[2]);
+var base = new Date(NOW.getFullYear(), NOW.getMonth(), NOW.getDate());
+return Math.round((target - base) / 86400000);
+}
+function statusOf(r) {
+if (TODAY > r.race_date) return { code: "ended", label: "已结束" };
+if (!r.reg_open && !r.reg_close) return { code: "info", label: "报名以官方为准" };
+if (r.reg_close && TODAY > r.reg_close) return { code: "closed", label: "已截止" };
+if (r.reg_open && TODAY < r.reg_open) return { code: "soon", label: "即将开始" };
+return { code: "open", label: "报名中" };
+}
+function haversine(lat1, lng1, lat2, lng2) {
+var R = 6371, rad = Math.PI / 180;
+var dLat = (lat2 - lat1) * rad, dLng = (lng2 - lng1) * rad;
+var a = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(lat1 * rad) * Math.cos(lat2 * rad) * Math.sin(dLng / 2) * Math.sin(dLng / 2);
+return 2 * R * Math.asin(Math.sqrt(a));
+}
+function distOf(r) {
+var c = CITY[r.city];
+if (!c) return null;
+return haversine(ME.lat, ME.lng, c[0], c[1]);
+}
+function escapeXml(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+function placeholder(name) {
+var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340">'
++ '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">'
++ '<stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs>'
++ '<rect width="640" height="340" fill="url(#g)"/>'
++ '<circle cx="540" cy="70" r="110" fill="rgba(255,255,255,0.08)"/>'
++ '<circle cx="80" cy="300" r="130" fill="rgba(255,255,255,0.08)"/>'
++ '<text x="32" y="270" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">' + escapeXml(name) + '</text>'
++ '<text x="32" y="308" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#dbeafe">MARATHON · 暂无宣传图，以官方为准</text>'
++ '</svg>';
+return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg).replace(/'/g, "%27");
+}
+// ===== 渲染 =====
+function render() {
+document.getElementById("today").textContent = todayText();
+document.getElementById("subtitle").textContent = "出发地：宁波大学（浙江宁波江北区） · 按开赛日期排序 · " + (USING_REAL ? "数据来自最酷 + 中国马拉松（田协官方）" : "当前为示例数据");
+var kw = document.getElementById("kw").value.trim();
+var st = document.getElementById("status").value;
+var sort = document.getElementById("sort").value;
+var range = parseFloat(document.getElementById("range").value);
+var rows = [];
+for (var i = 0; i < RACES.length; i++) {
+var r = RACES[i];
+r._status = statusOf(r);
+r._dist = distOf(r);
+if (kw && (r.name + r.city + r.province + r.venue).indexOf(kw) < 0) continue;
+if (st !== "all" && r._status.code !== st) continue;
+if (range > 0 && (r._dist === null || r._dist > range)) continue;
+rows.push(r);
+}
+rows.sort(function (a, b) {
+if (sort === "dist") return (a._dist === null ? 1e9 : a._dist) - (b._dist === null ? 1e9 : b._dist);
+if (sort === "regclose") return (a.reg_close || "9999") < (b.reg_close || "9999") ? -1 : 1;
+return a.race_date < b.race_date ? -1 : 1;
+});
+var html = "";
+for (var k = 0; k < rows.length; k++) {
+var x = rows[k];
+var img = x.poster ? x.poster : placeholder(x.name);
+var d = daysTo(x.race_date);
+var tags = "";
+for (var j = 0; j < x.distances.length; j++) tags += '<span class="tag">' + x.distances[j] + '</span>';
+if (x.grade) tags += '<span class="tag" style="background:#fef3c7;color:#92400e;">' + (x.grade.length <= 1 ? x.grade + ' 类赛事' : x.grade) + '</span>';
+html += '<div class="card">'
++ '<div class="poster"><img src="' + img + '" alt="' + x.name + '" onerror="this.onerror=null;this.src=\'' + placeholder(x.name) + '\'">'
++ '<span class="badge ' + x._status.code + '">' + x._status.label + '</span></div>'
++ '<div class="body">'
++ '<div class="title">' + (x.official_url ? '<a href="' + x.official_url + '" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">' + x.name + '</a>' : x.name) + '</div>'
++ '<div class="meta">📍 <b>' + x.province + ' · ' + x.city + '</b>　' + x.venue + '</div>'
++ '<div class="meta">🗓 开赛：<b>' + x.race_date + '</b>' + (d > 0 ? '（还有 ' + d + ' 天）' : (d === 0 ? '（就是今天）' : '（已结束）')) + '</div>'
++ '<div class="meta">📝 报名：' + ((x.reg_open && x.reg_close) ? x.reg_open + ' 至 ' + x.reg_close : (x.reg_close ? '截止 ' + x.reg_close : '以官方公告为准')) + '</div>'
++ '<div class="meta">💰 报名费：<b>' + (x.fee ? '¥' + x.fee + ' 起' : '以官方为准') + '</b>' + (x.ballot ? '　🎲 需抽签' : '') + '</div>'
++ (x._dist === null ? '' : '<div class="dist">🚗 距宁波大学约 ' + x._dist.toFixed(0) + ' km（直线距离）</div>')
++ '<div class="tags">' + tags + '</div>'
++ '<div class="meta" style="font-size:12px;color:#94a3b8;">来源：' + x.source + (x.updated_at ? ' · 更新于 ' + x.updated_at : '') + (x.demo ? '<span class="badge demo">示例</span>' : '') + '</div>'
++ '</div></div>';
+}
+document.getElementById("list").innerHTML = html || '<div class="empty">没有符合条件的赛事</div>';
+}
+function useMyLocation() {
+if (!navigator.geolocation) { alert("当前浏览器不支持定位"); return; }
+navigator.geolocation.getCurrentPosition(function (pos) {
+ME.lat = pos.coords.latitude;
+ME.lng = pos.coords.longitude;
+document.getElementById("subtitle").textContent = "已使用你的实时定位 · 按开赛日期排序";
+render();
+}, function () {
+alert("定位失败：需要允许定位权限（本地双击打开的文件可能不支持定位）");
+});
+}
+// ===== 启动 =====
+render();
+// 如果通过 http 服务或网站访问，并且同目录有 data.json，则用采集到的真实数据覆盖示例数据
+if (location.protocol.indexOf("http") === 0) {
+fetch("data.json", { cache: "no-store" }).then(function (res) {
+return res.ok ? res.json() : null;
+}).then(function (d) {
+if (Array.isArray(d) && d.length > 0) {
+RACES = d.map(function (r) { r.demo = false; return r; });
+document.getElementById("subtitle").textContent = "出发地：宁波大学（浙江宁波江北区） · 按开赛日期排序 · 数据来自 collect.py";
+render();
+}
+}).catch(function () {});
+}
+</script>
+</body>
+</html>
