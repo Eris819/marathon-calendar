@@ -16,7 +16,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/91917",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -36,7 +36,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/77080",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -56,7 +56,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/98335",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -77,7 +77,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/37382",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -97,7 +97,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/40799",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -117,7 +117,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/17874",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -137,7 +137,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/62623",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -157,7 +157,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/56048",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -177,7 +177,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/98403",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -198,7 +198,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/89955",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -219,7 +219,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/18807",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -240,7 +240,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/91761",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -260,7 +260,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/12477",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -280,7 +280,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/16059",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -300,7 +300,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/70995",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -320,7 +320,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/52218",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -341,7 +341,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/86520",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -361,7 +361,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/37616",
     "grade": "C（属地办赛）",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -381,7 +381,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/82947",
     "grade": "系列赛",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -402,7 +402,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/26381",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -422,7 +422,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/39209",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -442,7 +442,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/75295",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -462,7 +462,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/39931",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -482,7 +482,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/10882",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -502,7 +502,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/42368",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -522,7 +522,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/90926",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -542,7 +542,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/60217",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -562,7 +562,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/86435",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -582,7 +582,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/70004",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -603,7 +603,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/58617",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -623,7 +623,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/50510",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -643,7 +643,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/96969",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -664,7 +664,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/58057",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -684,7 +684,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/47641",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -704,7 +704,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/93888",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -724,7 +724,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/33167",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -744,7 +744,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/83246",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -764,7 +764,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/46298",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -785,7 +785,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/37587",
     "grade": "B",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -806,7 +806,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/67970",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -826,7 +826,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/23165",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -847,7 +847,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/70360",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -868,7 +868,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/76249",
     "grade": "A",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -888,7 +888,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/66362",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -908,7 +908,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/71542",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -928,7 +928,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/76264",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -949,7 +949,7 @@ window.RACE_DATA = [
     "official_url": "https://www.runchina.org.cn",
     "grade": "A",
     "source": "中国马拉松（田协官方）",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -969,7 +969,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/15387",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -989,7 +989,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/37493",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1009,7 +1009,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/15368",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1029,7 +1029,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/39896",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1049,7 +1049,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/10956",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1069,7 +1069,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/76829",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1089,7 +1089,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/81925",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1109,7 +1109,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/23991",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1129,7 +1129,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/58480",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1149,7 +1149,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/64432",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1169,7 +1169,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/72688",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1189,7 +1189,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/71325",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1209,7 +1209,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/79744",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1229,7 +1229,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/62184",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1249,7 +1249,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/37076",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1269,7 +1269,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/24263",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1289,7 +1289,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/13900",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1309,7 +1309,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/57754",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1329,7 +1329,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/58719",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1349,7 +1349,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/61684",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1369,7 +1369,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/37017",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1389,7 +1389,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/45161",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1409,7 +1409,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/21905",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1429,7 +1429,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/74045",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1449,7 +1449,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/53681",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1469,7 +1469,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/36753",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1489,7 +1489,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/16673",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1509,7 +1509,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/85393",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1529,7 +1529,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/60915",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1549,7 +1549,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/53067",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1569,7 +1569,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/10294",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1589,7 +1589,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/95344",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1609,7 +1609,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/32373",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1629,7 +1629,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/87902",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1649,7 +1649,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/97531",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1669,7 +1669,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/31314",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1689,7 +1689,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/86038",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1709,7 +1709,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/76811",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1729,7 +1729,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/19253",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1749,7 +1749,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/39137",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1769,7 +1769,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/30475",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1789,7 +1789,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/78094",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1809,7 +1809,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/11904",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1829,7 +1829,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/68638",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1849,7 +1849,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/58261",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1869,7 +1869,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/33265",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1889,7 +1889,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/18554",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1909,7 +1909,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/93352",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1929,7 +1929,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/55190",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1949,7 +1949,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/12334",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1969,7 +1969,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/66764",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -1989,7 +1989,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/24108",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2009,7 +2009,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/62057",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2029,7 +2029,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/30317",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2049,7 +2049,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/75100",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2069,7 +2069,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/79113",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2089,7 +2089,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/28600",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2109,7 +2109,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/38416",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2129,7 +2129,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/63554",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2149,7 +2149,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/77160",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2169,7 +2169,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/52439",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2189,7 +2189,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/14103",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2209,7 +2209,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/55812",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2229,7 +2229,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/90796",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2249,7 +2249,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/38023",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2269,7 +2269,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/35270",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2289,7 +2289,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/21203",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2309,7 +2309,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/66254",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2329,7 +2329,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/78686",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2349,7 +2349,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/98192",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2369,7 +2369,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/71104",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2389,7 +2389,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/88532",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2409,7 +2409,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/18731",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2429,7 +2429,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/79117",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2449,7 +2449,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/58876",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2469,7 +2469,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/39418",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2489,7 +2489,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/48608",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2509,7 +2509,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/34718",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2529,7 +2529,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/99549",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2549,7 +2549,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/48953",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2569,7 +2569,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/96008",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2589,7 +2589,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/11611",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2609,7 +2609,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/95996",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2629,7 +2629,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/19671",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2649,7 +2649,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/43037",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2669,7 +2669,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/14449",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2689,7 +2689,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/82867",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2709,7 +2709,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/31591",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2729,7 +2729,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/34180",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2749,7 +2749,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/31833",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2769,7 +2769,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/57468",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2789,7 +2789,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/13732",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   },
   {
@@ -2809,7 +2809,7 @@ window.RACE_DATA = [
     "official_url": "https://zuicool.com/event/30193",
     "grade": "",
     "source": "最酷",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-19",
     "demo": false
   }
 ];
