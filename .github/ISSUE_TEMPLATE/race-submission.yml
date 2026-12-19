@@ -1,0 +1,57 @@
+name: 补充 / 修正赛事信息
+description: 发现赛事日历遗漏了某场比赛，或信息有误？请填这个表单
+title: "[赛事补充] "
+labels: ["赛事补充"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢帮忙完善马拉松赛事日历！请尽量填写你确认过的信息，报名时间与费用请以官方公告为准。
+  - type: input
+    id: name
+    attributes:
+      label: 赛事名称
+      placeholder: 例如：2027 宁波马拉松
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: 开赛日期
+      placeholder: 例如：2027-04-18
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: 举办地点
+      placeholder: 例如：浙江 宁波 宁波三江口
+    validations:
+      required: true
+  - type: input
+    id: reg
+    attributes:
+      label: 报名时间（开始 ~ 截止）
+      placeholder: 例如：2027-01-05 10:00 ~ 2027-02-20 18:00
+  - type: input
+    id: fee
+    attributes:
+      label: 报名费
+      placeholder: 例如：全程 150 元 / 半程 120 元
+  - type: input
+    id: url
+    attributes:
+      label: 官方公告或报名链接
+      placeholder: https://...
+  - type: textarea
+    id: extra
+    attributes:
+      label: 其他补充信息
+      description: 参赛规模、抽签方式、比赛项目、海报链接等，或者信息来源截图
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我确认以上信息来自公开渠道或官方公告
+          required: true
