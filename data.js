@@ -1,451 +1,5 @@
 window.RACE_DATA = [
   {
-    "name": "2026 WSE 10KM OPEN 珠海站",
-    "province": "广东",
-    "city": "珠海",
-    "venue": "香洲区 格力海岸公园",
-    "race_date": "2026-12-20",
-    "reg_open": null,
-    "reg_close": "2026-12-09",
-    "fee": null,
-    "distances": [
-      "10公里"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/39209/logo-01M5M3P85H0SZA2DDFCFFP0JJ6.jpg",
-    "grade": "",
-    "summary": "提示：12月20日举办",
-    "official_url": "https://zuicool.com/event/39209",
-    "source": "最酷",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026中国田径协会10公里精英赛总决赛（眉山）",
-    "province": "四川",
-    "city": "眉山",
-    "venue": "东坡区 眉山城市新中心体育公园（海拔417米）",
-    "race_date": "2026-12-20",
-    "reg_open": "2026-10-30",
-    "reg_close": "2026-11-18",
-    "fee": null,
-    "distances": [
-      "10公里"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/82947/logo-01M65CAR7TY7NW1YNYY9QGRYTN.jpg",
-    "grade": "系列赛",
-    "summary": "中田协主办！年终总决赛！",
-    "official_url": "https://zuicool.com/event/82947",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026中山翠亨新区半程马拉松",
-    "province": "广东",
-    "city": "中山",
-    "venue": "翠亨新区马鞍岛 海风路东口（集盒·翠亨里）",
-    "race_date": "2026-12-20",
-    "reg_open": "2026-10-21",
-    "reg_close": "2026-11-10",
-    "fee": null,
-    "distances": [
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/37616/logo-01M5D18G9RCTDVYK5N2STMNGHT.jpg",
-    "grade": "C（属地办赛）",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/37616",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026南宁马拉松",
-    "province": "广西",
-    "city": "南宁",
-    "venue": "青秀区 民族广场",
-    "race_date": "2026-12-20",
-    "reg_open": "2026-10-20",
-    "reg_close": "2026-11-01",
-    "fee": 180,
-    "distances": [
-      "全程",
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/86520/logo-01KYVAQTJGNDK7772CFYYM27P3.jpg",
-    "grade": "A",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/86520",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026厦门环东半程马拉松",
-    "province": "福建",
-    "city": "厦门",
-    "venue": "同安区 厦门环东海域美峰体育公园",
-    "race_date": "2026-12-20",
-    "reg_open": "2026-09-16",
-    "reg_close": "2026-10-06",
-    "fee": null,
-    "distances": [
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/62623/logo-01M2M4GHET91M4450ERE1P2B9T.jpg",
-    "grade": "A",
-    "summary": "最速赛道，再创PB！",
-    "official_url": "https://zuicool.com/event/62623",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026固安·京南迎新亲子跑",
-    "province": "河北",
-    "city": "廊坊",
-    "venue": "固安县 乐行自行车运动乐园广场内",
-    "race_date": "2026-12-20",
-    "reg_open": null,
-    "reg_close": "2026-12-11",
-    "fee": null,
-    "distances": [
-      "路跑"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/52218/logo-01M8C0TKHHATFQATMHGG1M8H7T.jpg",
-    "grade": "",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/52218",
-    "source": "最酷",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026固安辞旧迎新长跑节",
-    "province": "河北",
-    "city": "廊坊",
-    "venue": "固安县 乐行自行车运动乐园广场内",
-    "race_date": "2026-12-20",
-    "reg_open": null,
-    "reg_close": "2026-12-11",
-    "fee": null,
-    "distances": [
-      "路跑"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/70995/logo-01M7FQA5VJZSS3SR67207ZM1GF.jpg",
-    "grade": "",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/70995",
-    "source": "最酷",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026广州马拉松",
-    "province": "广东",
-    "city": "广州",
-    "venue": "天河区 天河体育中心",
-    "race_date": "2026-12-20",
-    "reg_open": "2026-09-02",
-    "reg_close": "2026-09-11",
-    "fee": 180,
-    "distances": [
-      "全程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/16059/logo-01KBD9FY500F5GY51E0YDMFSJ0.png",
-    "grade": "A",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/16059",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026柳州半程马拉松",
-    "province": "广西",
-    "city": "柳州",
-    "venue": "柳州市",
-    "race_date": "2026-12-20",
-    "reg_open": null,
-    "reg_close": null,
-    "fee": null,
-    "distances": [
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "https://zc3-op.bkt.zuicool.com/poster_tmp_head.jpg",
-    "grade": "",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/12477",
-    "source": "最酷",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026汕头马拉松",
-    "province": "广东",
-    "city": "汕头",
-    "venue": "海滨路粤东信息大厦路段",
-    "race_date": "2026-12-20",
-    "reg_open": "2026-09-10",
-    "reg_close": "2026-09-28",
-    "fee": 200,
-    "distances": [
-      "全程",
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/91761/logo-01M1ZEZGGWM3KDMZQRECWDNRP5.jpg",
-    "grade": "A",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/91761",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026江门马拉松",
-    "province": "广东",
-    "city": "江门",
-    "venue": "蓬江区 五邑华侨广场",
-    "race_date": "2026-12-20",
-    "reg_open": "2026-09-07",
-    "reg_close": "2026-10-31",
-    "fee": null,
-    "distances": [
-      "全程",
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/18807/logo-01M1X6J6SQW3JK9S94NP480BWN.jpg",
-    "grade": "A",
-    "summary": "跑游”中国侨都“！",
-    "official_url": "https://zuicool.com/event/18807",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026海南儋州马拉松",
-    "province": "海南",
-    "city": "儋州",
-    "venue": "洋浦滨海文化广场",
-    "race_date": "2026-12-20",
-    "reg_open": "2026-09-16",
-    "reg_close": "2026-11-12",
-    "fee": 180,
-    "distances": [
-      "全程",
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/89955/logo-01M2GKEKDNKBD5J825RZW0W2E3.jpg",
-    "grade": "A",
-    "summary": "滨海赛道，风光无限！海南历史最悠久马拉松！",
-    "official_url": "https://zuicool.com/event/89955",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026深圳南山半程马拉松",
-    "province": "广东",
-    "city": "深圳",
-    "venue": "南山区 沙河西路后海二桥（深圳人才公园东门）",
-    "race_date": "2026-12-20",
-    "reg_open": "2026-11-22",
-    "reg_close": "2026-11-25",
-    "fee": 198,
-    "distances": [
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/98403/logo-01M7YVP9XBPG9MGX8XEW8PJBZR.jpg",
-    "grade": "A",
-    "summary": "深圳最繁华市区半马！",
-    "official_url": "https://zuicool.com/event/98403",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026清迈马拉松",
-    "province": "泰国",
-    "city": "清迈",
-    "venue": "塔佩门",
-    "race_date": "2026-12-20",
-    "reg_open": null,
-    "reg_close": "2026-09-30",
-    "fee": null,
-    "distances": [
-      "全程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/56048/logo-01KDNMACZJQ0CGZPHBVV6G5CES.jpg",
-    "grade": "",
-    "summary": "泰国超人气网红旅游马拉松！",
-    "official_url": "https://zuicool.com/event/56048",
-    "source": "最酷",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026苏州太湖10K精英赛·QueenRun10K精英赛",
-    "province": "江苏",
-    "city": "苏州",
-    "venue": "马山游客中心·环太湖数字跑道",
-    "race_date": "2026-12-20",
-    "reg_open": "2026-10-09",
-    "reg_close": "2026-11-09",
-    "fee": null,
-    "distances": [
-      "10公里"
-    ],
-    "ballot": true,
-    "poster": "https://s.pro.zuicool.com/events/17874/logo-01M4FK1XZA8PH9WDK2XTTFWBW9.jpg",
-    "grade": "",
-    "summary": "2026苏州年度收官之战！",
-    "official_url": "https://zuicool.com/event/17874",
-    "source": "最酷",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026莆田马拉松",
-    "province": "福建",
-    "city": "莆田",
-    "venue": "荔城区 玉湖路 玉湖环湖公园",
-    "race_date": "2026-12-20",
-    "reg_open": "2026-11-06",
-    "reg_close": "2026-11-13",
-    "fee": 180,
-    "distances": [
-      "全程",
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/26381/logo-01M6SFNERTB682ZNBFH9NESJ2B.jpg",
-    "grade": "A",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/26381",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026运满满10KM城市联赛（东莞滨海湾站）",
-    "province": "广东",
-    "city": "东莞",
-    "venue": "滨海湾星海营地",
-    "race_date": "2026-12-20",
-    "reg_open": null,
-    "reg_close": "2026-12-16",
-    "fee": null,
-    "distances": [
-      "10公里"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/40799/logo-01M98A2X26HW5BGH8MP4KZARQ1.jpg",
-    "grade": "",
-    "summary": "东莞最治愈的滨海碧道",
-    "official_url": "https://zuicool.com/event/40799",
-    "source": "最酷",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "2026阳江海陵岛马拉松",
-    "province": "广东",
-    "city": "阳江",
-    "venue": "江城区 海陵岛 螺洲海滨公园",
-    "race_date": "2026-12-20",
-    "reg_open": null,
-    "reg_close": "2026-11-30",
-    "fee": null,
-    "distances": [
-      "全程",
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/37382/logo-01M3PT27JP1T76CYCB5TPEPZT8.jpg",
-    "grade": "A",
-    "summary": "广东绝美海岛马拉松！",
-    "official_url": "https://zuicool.com/event/37382",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "全民健康跑系列活动-2026第三届京南长跑节",
-    "province": "北京",
-    "city": "北京",
-    "venue": "大兴区 南海子公园二期南门南海子文化展馆门口",
-    "race_date": "2026-12-20",
-    "reg_open": null,
-    "reg_close": "2026-12-09",
-    "fee": null,
-    "distances": [
-      "路跑"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/98335/logo-01M51TCF03KMFQVDJKSCWTF49M.jpg",
-    "grade": "",
-    "summary": "延期提示：因不可抗力因素，从11月22日延期至12月20日",
-    "official_url": "https://zuicool.com/event/98335",
-    "source": "最酷",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
-    "name": "全民健康跑系列活动-2026第三届南海子辞旧迎新欢乐跑",
-    "province": "北京",
-    "city": "北京",
-    "venue": "大兴区 南海子公园二期南门南海子文化展馆门口",
-    "race_date": "2026-12-20",
-    "reg_open": null,
-    "reg_close": "2026-12-14",
-    "fee": null,
-    "distances": [
-      "路跑"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/77080/logo-01M6R4MXTXV2QDRAESH1EBF1CK.jpg",
-    "grade": "",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/77080",
-    "source": "最酷",
-    "updated_at": "2026-12-20",
-    "detail_checked": "2026-12-19",
-    "demo": false
-  },
-  {
     "name": "2026赛季北京轨迹联赛第15站-瑞羊迎春",
     "province": "北京",
     "city": "北京",
@@ -463,7 +17,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/42368",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -485,7 +39,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/10882",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -507,7 +61,7 @@ window.RACE_DATA = [
     "summary": "夜跑星空，奔赴超马之夜！",
     "official_url": "https://zuicool.com/event/39931",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -529,7 +83,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/75295",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -551,7 +105,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/76264",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -573,7 +127,7 @@ window.RACE_DATA = [
     "summary": "踏雪巡边，赓续英魂！冰雪跑迎新年！",
     "official_url": "https://zuicool.com/event/71542",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -595,7 +149,7 @@ window.RACE_DATA = [
     "summary": "延期提示：受台风天气影响，从10月25日延期至12月27日举办",
     "official_url": "https://zuicool.com/event/66362",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -618,7 +172,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://www.runchina.org.cn",
     "source": "中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "",
     "demo": false
   },
@@ -641,7 +195,7 @@ window.RACE_DATA = [
     "summary": "广东年终收官马！穿越古今，畅跑客都！",
     "official_url": "https://zuicool.com/event/70360",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -663,7 +217,7 @@ window.RACE_DATA = [
     "summary": "山海相拥，琴澳共融。",
     "official_url": "https://zuicool.com/event/23165",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -686,7 +240,7 @@ window.RACE_DATA = [
     "summary": "华南最佳PB赛道之一！奔赴客家古邑，感受中华恐龙之乡，最美万绿河源的魅力。",
     "official_url": "https://zuicool.com/event/37587",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -708,7 +262,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/46298",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -730,7 +284,7 @@ window.RACE_DATA = [
     "summary": "完赛奖牌、参赛服公布！",
     "official_url": "https://zuicool.com/event/83246",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -752,7 +306,7 @@ window.RACE_DATA = [
     "summary": "完赛即获本地特色江永香柚一箱哦～",
     "official_url": "https://zuicool.com/event/33167",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -774,7 +328,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/93888",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -796,7 +350,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/47641",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -819,7 +373,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/58057",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -842,7 +396,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/76249",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -864,7 +418,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/96969",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -886,7 +440,7 @@ window.RACE_DATA = [
     "summary": "“坡缓路平”的快速赛道，沉浸式领略长江之畔的山水之美！",
     "official_url": "https://zuicool.com/event/50510",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -909,7 +463,7 @@ window.RACE_DATA = [
     "summary": "广州年度收官马拉松！",
     "official_url": "https://zuicool.com/event/58617",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -931,7 +485,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/70004",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -953,7 +507,7 @@ window.RACE_DATA = [
     "summary": "田协A类赛事！年终总决赛，别错过哦！",
     "official_url": "https://zuicool.com/event/86435",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -975,7 +529,7 @@ window.RACE_DATA = [
     "summary": "THE COLOR RUN中国10周年之旅收官战，大湾区的彩粉儿们，冲啊！",
     "official_url": "https://zuicool.com/event/60217",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -997,7 +551,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/61684",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1019,7 +573,7 @@ window.RACE_DATA = [
     "summary": "迎新纳福跑+闯关挖朱砂+祈福许愿，亲子新年仪式感拉满！",
     "official_url": "https://zuicool.com/event/58719",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1041,7 +595,7 @@ window.RACE_DATA = [
     "summary": "一年一次在上海F1国际赛车场跑马拉松的机会，别错过哦！",
     "official_url": "https://zuicool.com/event/57754",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1063,7 +617,7 @@ window.RACE_DATA = [
     "summary": "中国大陆最东端的城市新年迎新跑！",
     "official_url": "https://zuicool.com/event/13900",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1085,7 +639,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/24263",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1107,7 +661,7 @@ window.RACE_DATA = [
     "summary": "元旦奥森见！",
     "official_url": "https://zuicool.com/event/37076",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1129,7 +683,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/62184",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1151,7 +705,7 @@ window.RACE_DATA = [
     "summary": "大陆海岸最东端·零点跨年跑，赛道焕新，一起打卡海岸风光！",
     "official_url": "https://zuicool.com/event/79744",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1173,7 +727,7 @@ window.RACE_DATA = [
     "summary": "平时只对职业车队开放的越野赛道，首次向全民跑者敞开！",
     "official_url": "https://zuicool.com/event/71325",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1195,7 +749,7 @@ window.RACE_DATA = [
     "summary": "深圳元旦迎新跑，五大会场、八大公园，万人用脚步开启新年！",
     "official_url": "https://zuicool.com/event/72688",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1217,7 +771,7 @@ window.RACE_DATA = [
     "summary": "华南地区首个田协认证女子半马、全国最大规模女子半马！奖牌、参赛包、参赛服夯爆了！",
     "official_url": "https://zuicool.com/event/64432",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1239,7 +793,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/58480",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1261,7 +815,7 @@ window.RACE_DATA = [
     "summary": "一年一次跑上海F1国际赛车场的机会，别错过哦！",
     "official_url": "https://zuicool.com/event/23991",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1283,7 +837,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/81925",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1305,7 +859,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/76829",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1327,7 +881,7 @@ window.RACE_DATA = [
     "summary": "报名就送抓绒帽！一起喜羊羊！",
     "official_url": "https://zuicool.com/event/10956",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1349,7 +903,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/39896",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1371,7 +925,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/15368",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1393,7 +947,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/37493",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1415,7 +969,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/15387",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1437,7 +991,7 @@ window.RACE_DATA = [
     "summary": "全国唯一！跑过中国+缅甸两国！",
     "official_url": "https://zuicool.com/event/21905",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1459,7 +1013,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/45161",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1481,7 +1035,7 @@ window.RACE_DATA = [
     "summary": "海丝之路，山海之约！你跑过的，是石狮最精华的城市画卷。",
     "official_url": "https://zuicool.com/event/37017",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1503,7 +1057,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/60915",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1525,7 +1079,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/85393",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1547,7 +1101,7 @@ window.RACE_DATA = [
     "summary": "延期提示：从2026年11月22日延期至2027年1月3日举办",
     "official_url": "https://zuicool.com/event/16673",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1569,7 +1123,7 @@ window.RACE_DATA = [
     "summary": "跑步+助农！每人送5斤橙子！",
     "official_url": "https://zuicool.com/event/36753",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1591,8 +1145,30 @@ window.RACE_DATA = [
     "summary": "提示：因故延期，具体举办时间另行通知。",
     "official_url": "https://zuicool.com/event/53681",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
+    "demo": false
+  },
+  {
+    "name": "2027爱徒野成都青龙湖新年跑",
+    "province": "四川",
+    "city": "成都",
+    "venue": "龙泉驿区 成都青龙湖湿地公园",
+    "race_date": "2027-01-03",
+    "reg_open": null,
+    "reg_close": "2026-12-29",
+    "fee": null,
+    "distances": [
+      "路跑"
+    ],
+    "ballot": false,
+    "poster": "https://s.pro.zuicool.com/events/44859/logo-01MA9N6RMB8ZQTCWP6RFD82Z7W.jpg",
+    "grade": "",
+    "summary": "",
+    "official_url": "https://zuicool.com/event/44859",
+    "source": "最酷",
+    "updated_at": "2026-12-21",
+    "detail_checked": "2026-12-21",
     "demo": false
   },
   {
@@ -1613,7 +1189,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/74045",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1635,7 +1211,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/10294",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1657,7 +1233,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/53067",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1679,7 +1255,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/19253",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1701,7 +1277,7 @@ window.RACE_DATA = [
     "summary": "延长报名，不抽签了",
     "official_url": "https://zuicool.com/event/76811",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1723,7 +1299,7 @@ window.RACE_DATA = [
     "summary": "世界白金标赛事，全国TOP级绝美赛道，跑一次就上瘾，等你来打卡！",
     "official_url": "https://zuicool.com/event/86038",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1745,7 +1321,7 @@ window.RACE_DATA = [
     "summary": "一次“左手咖啡右手茶”的浪漫奔赴",
     "official_url": "https://zuicool.com/event/31314",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1767,7 +1343,7 @@ window.RACE_DATA = [
     "summary": "新年第一跑，就跑东澳岛！",
     "official_url": "https://zuicool.com/event/97531",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1789,7 +1365,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/87902",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1811,7 +1387,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/32373",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1833,7 +1409,7 @@ window.RACE_DATA = [
     "summary": "注：活动路线为老山智慧赛道，单圈距离4公里。",
     "official_url": "https://zuicool.com/event/95344",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1855,7 +1431,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/39137",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1877,7 +1453,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/55190",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1899,7 +1475,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/93352",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1921,7 +1497,7 @@ window.RACE_DATA = [
     "summary": "迎接新年，奔跑枣庄！",
     "official_url": "https://zuicool.com/event/18554",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1943,7 +1519,7 @@ window.RACE_DATA = [
     "summary": "在天河森林赛道奔跑！",
     "official_url": "https://zuicool.com/event/33265",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1965,7 +1541,7 @@ window.RACE_DATA = [
     "summary": "暖冬之约，川内首跑！",
     "official_url": "https://zuicool.com/event/58261",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -1987,7 +1563,7 @@ window.RACE_DATA = [
     "summary": "亚洲魔鬼马拉松赛道，桥隧比较高，挑战难度较大！",
     "official_url": "https://zuicool.com/event/68638",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2009,7 +1585,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/11904",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2031,7 +1607,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/78094",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2053,7 +1629,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/30475",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2075,7 +1651,7 @@ window.RACE_DATA = [
     "summary": "奥森迎新，新春纳福！送软壳加绒马甲！",
     "official_url": "https://zuicool.com/event/12334",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2097,7 +1673,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/24108",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2119,7 +1695,7 @@ window.RACE_DATA = [
     "summary": "冬跑逐风，步步锐进！",
     "official_url": "https://zuicool.com/event/66764",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2141,7 +1717,7 @@ window.RACE_DATA = [
     "summary": "中国田径协会主办！2027苏州首场，太仓唯一一场国家级路跑赛事，太仓诚意十足。",
     "official_url": "https://zuicool.com/event/79113",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2163,7 +1739,7 @@ window.RACE_DATA = [
     "summary": "元宵辞旧，逐光启新！",
     "official_url": "https://zuicool.com/event/75100",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2185,7 +1761,7 @@ window.RACE_DATA = [
     "summary": "长春一年一度冬季冰雪跑盛会！十周年跑！",
     "official_url": "https://zuicool.com/event/30317",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2207,7 +1783,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/62057",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2229,7 +1805,7 @@ window.RACE_DATA = [
     "summary": "跑李白故里、游诗意江油",
     "official_url": "https://zuicool.com/event/77160",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2251,7 +1827,7 @@ window.RACE_DATA = [
     "summary": "国内唯二白金标半马之一，国内最快半马赛道之一",
     "official_url": "https://zuicool.com/event/28600",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2273,7 +1849,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/63554",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2295,7 +1871,7 @@ window.RACE_DATA = [
     "summary": "龙行山水千重翠，四海共赴一城春！",
     "official_url": "https://zuicool.com/event/38416",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2317,7 +1893,7 @@ window.RACE_DATA = [
     "summary": "世界马拉松大满贯之一",
     "official_url": "https://zuicool.com/event/38023",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2339,7 +1915,7 @@ window.RACE_DATA = [
     "summary": "世界马拉松大满贯之一",
     "official_url": "https://zuicool.com/event/90796",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2361,7 +1937,7 @@ window.RACE_DATA = [
     "summary": "“南京草莓马拉松”，实现草莓自由！",
     "official_url": "https://zuicool.com/event/55812",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2383,7 +1959,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/14103",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2405,7 +1981,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/52439",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2427,7 +2003,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/98192",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2449,7 +2025,7 @@ window.RACE_DATA = [
     "summary": "全球白金标女子马拉松！拿Baccarat完赛水晶杯！女性赛事行业标杆！",
     "official_url": "https://zuicool.com/event/78686",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2471,7 +2047,7 @@ window.RACE_DATA = [
     "summary": "春风赴约，印启十年！",
     "official_url": "https://zuicool.com/event/66254",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2493,8 +2069,30 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/21203",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
+    "demo": false
+  },
+  {
+    "name": "2027远安半程马拉松",
+    "province": "湖北",
+    "city": "宜昌",
+    "venue": "远安县 桃花岛生态湿地公园",
+    "race_date": "2027-03-14",
+    "reg_open": null,
+    "reg_close": null,
+    "fee": null,
+    "distances": [
+      "半程"
+    ],
+    "ballot": false,
+    "poster": "https://s.pro.zuicool.com/events/73466/logo-01MA9PMN2B13ZMST0D5V6GC00B.jpg",
+    "grade": "",
+    "summary": "湖北醉美油菜花马拉松！",
+    "official_url": "https://zuicool.com/event/73466",
+    "source": "最酷",
+    "updated_at": "2026-12-21",
+    "detail_checked": "2026-12-21",
     "demo": false
   },
   {
@@ -2515,7 +2113,7 @@ window.RACE_DATA = [
     "summary": "延期提示：从2026年12月13日延期至2027年3月14日",
     "official_url": "https://zuicool.com/event/35270",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2537,7 +2135,7 @@ window.RACE_DATA = [
     "summary": "有机会直通2027宁海越野挑战赛",
     "official_url": "https://zuicool.com/event/71104",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2559,8 +2157,30 @@ window.RACE_DATA = [
     "summary": "国内口碑和人气双爆棚的马拉松之一！",
     "official_url": "https://zuicool.com/event/79117",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
+    "demo": false
+  },
+  {
+    "name": "2027奉化马拉松",
+    "province": "浙江",
+    "city": "宁波",
+    "venue": "奉化区 体育中心西一门（桥东岸路）",
+    "race_date": "2027-03-21",
+    "reg_open": null,
+    "reg_close": null,
+    "fee": null,
+    "distances": [
+      "全程"
+    ],
+    "ballot": false,
+    "poster": "https://s.pro.zuicool.com/events/58481/logo-01MA9RV3CM4VCN5W0CEENXR6S0.jpg",
+    "grade": "",
+    "summary": "十届有约，“桃”醉奉化！",
+    "official_url": "https://zuicool.com/event/58481",
+    "source": "最酷",
+    "updated_at": "2026-12-21",
+    "detail_checked": "2026-12-21",
     "demo": false
   },
   {
@@ -2581,7 +2201,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/18731",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2603,7 +2223,7 @@ window.RACE_DATA = [
     "summary": "白金标赛事！严肃跑者PB天堂！亚洲最快马拉松赛道之一！",
     "official_url": "https://zuicool.com/event/88532",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2625,7 +2245,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/99549",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2647,7 +2267,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/34718",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2669,7 +2289,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/48608",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2691,7 +2311,7 @@ window.RACE_DATA = [
     "summary": "直升机领航起跑！长三角地区唯一的航空主题马拉松！",
     "official_url": "https://zuicool.com/event/39418",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2713,7 +2333,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/58876",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2735,7 +2355,7 @@ window.RACE_DATA = [
     "summary": "喜迎50周年！纪念属性拉满！",
     "official_url": "https://zuicool.com/event/96008",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2757,7 +2377,7 @@ window.RACE_DATA = [
     "summary": "打卡世界著名的时尚之都",
     "official_url": "https://zuicool.com/event/48953",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2779,7 +2399,7 @@ window.RACE_DATA = [
     "summary": "奔跑运河岸，邂逅古城美！",
     "official_url": "https://zuicool.com/event/11611",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2801,7 +2421,7 @@ window.RACE_DATA = [
     "summary": "直通大满贯！",
     "official_url": "https://zuicool.com/event/95996",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2823,7 +2443,7 @@ window.RACE_DATA = [
     "summary": "世界金标赛事！跑游捷克首都！绝美赛道！",
     "official_url": "https://zuicool.com/event/19671",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2845,7 +2465,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/14449",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2867,7 +2487,7 @@ window.RACE_DATA = [
     "summary": "极限挑战！需攀爬5164级长城台阶，你敢挑战吗？",
     "official_url": "https://zuicool.com/event/43037",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2889,7 +2509,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/82867",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2911,7 +2531,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/34180",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2933,7 +2553,7 @@ window.RACE_DATA = [
     "summary": "2027年将正式成为世界马拉松大满贯第八个成员赛事",
     "official_url": "https://zuicool.com/event/31591",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2955,7 +2575,7 @@ window.RACE_DATA = [
     "summary": "长白之夏，森氧绿肺！",
     "official_url": "https://zuicool.com/event/31833",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2977,7 +2597,7 @@ window.RACE_DATA = [
     "summary": "直通大满贯！",
     "official_url": "https://zuicool.com/event/57468",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -2999,7 +2619,7 @@ window.RACE_DATA = [
     "summary": "直通大满贯！",
     "official_url": "https://zuicool.com/event/13732",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   },
@@ -3021,7 +2641,7 @@ window.RACE_DATA = [
     "summary": "",
     "official_url": "https://zuicool.com/event/30193",
     "source": "最酷",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "detail_checked": "2026-12-19",
     "demo": false
   }
