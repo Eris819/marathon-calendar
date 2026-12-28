@@ -1,452 +1,5 @@
 [
   {
-    "name": "2026 WSE 10KM OPEN 佛山站",
-    "province": "广东",
-    "city": "佛山",
-    "venue": "南海区 南海文翰湖公园",
-    "race_date": "2026-12-27",
-    "reg_open": null,
-    "reg_close": "2026-12-16",
-    "fee": null,
-    "distances": [
-      "10公里"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/76264/logo-01KV0HVE6J1MSKMMJ0PHEC27ZE.jpg",
-    "grade": "",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/76264",
-    "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "2026图们边境守护跑",
-    "province": "吉林",
-    "city": "延边朝鲜族",
-    "venue": "图们市 图们江广场",
-    "race_date": "2026-12-27",
-    "reg_open": null,
-    "reg_close": "2026-12-20",
-    "fee": null,
-    "distances": [
-      "路跑"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/71542/logo-01M8XC2PGBYDCK0ZJAWET80S27.jpg",
-    "grade": "",
-    "summary": "踏雪巡边，赓续英魂！冰雪跑迎新年！",
-    "official_url": "https://zuicool.com/event/71542",
-    "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "2026安世半导体（中国）上海10公里精英赛",
-    "province": "上海",
-    "city": "上海",
-    "venue": "普陀区 光复西路",
-    "race_date": "2026-12-27",
-    "reg_open": "2026-09-08",
-    "reg_close": "2026-09-11",
-    "fee": 100,
-    "distances": [
-      "10公里"
-    ],
-    "ballot": true,
-    "poster": "https://s.pro.zuicool.com/events/66362/logo-01M2CZ00R1F7DMQAY89JY1F90K.jpg",
-    "grade": "",
-    "summary": "延期提示：受台风天气影响，从10月25日延期至12月27日举办",
-    "official_url": "https://zuicool.com/event/66362",
-    "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "2026惠州马拉松",
-    "province": "广东",
-    "city": "惠州",
-    "venue": "具体地点以官方为准",
-    "race_date": "2026-12-27",
-    "reg_open": null,
-    "reg_close": null,
-    "fee": null,
-    "distances": [
-      "全程",
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "",
-    "grade": "A",
-    "summary": "",
-    "official_url": "https://www.runchina.org.cn",
-    "source": "中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
-    "demo": false
-  },
-  {
-    "name": "2026梅州马拉松",
-    "province": "广东",
-    "city": "梅州",
-    "venue": "梅县区 梅县人民广场",
-    "race_date": "2026-12-27",
-    "reg_open": null,
-    "reg_close": "2026-11-26",
-    "fee": null,
-    "distances": [
-      "全程",
-      "半程"
-    ],
-    "ballot": true,
-    "poster": "https://s.pro.zuicool.com/events/70360/logo-01M4WDMC56DVZ4ZAEF0FM6PWYW.jpg",
-    "grade": "A",
-    "summary": "广东年终收官马！穿越古今，畅跑客都！",
-    "official_url": "https://zuicool.com/event/70360",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "2026横琴马拉松",
-    "province": "广东",
-    "city": "珠海",
-    "venue": "香洲区 广东省横琴粤澳深度合作区",
-    "race_date": "2026-12-27",
-    "reg_open": null,
-    "reg_close": "2026-09-12",
-    "fee": 200,
-    "distances": [
-      "全程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/23165/logo-01M0A1B20B370YMH2P9G5TFTVQ.jpg",
-    "grade": "A",
-    "summary": "山海相拥，琴澳共融。",
-    "official_url": "https://zuicool.com/event/23165",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "2026河源万绿湖马拉松",
-    "province": "广东",
-    "city": "河源",
-    "venue": "源城区 河源市体育馆",
-    "race_date": "2026-12-27",
-    "reg_open": null,
-    "reg_close": "2026-11-30",
-    "fee": null,
-    "distances": [
-      "全程",
-      "半程"
-    ],
-    "ballot": true,
-    "poster": "https://s.pro.zuicool.com/events/37587/logo-01M5VMA8T2K8JFN0CM2GPY3MWG.jpg",
-    "grade": "B",
-    "summary": "华南最佳PB赛道之一！奔赴客家古邑，感受中华恐龙之乡，最美万绿河源的魅力。",
-    "official_url": "https://zuicool.com/event/37587",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "2026海南 (三亚) 马拉松",
-    "province": "海南",
-    "city": "三亚",
-    "venue": "三亚市",
-    "race_date": "2026-12-27",
-    "reg_open": null,
-    "reg_close": null,
-    "fee": null,
-    "distances": [
-      "全程"
-    ],
-    "ballot": false,
-    "poster": "https://zc3-op.bkt.zuicool.com/poster_tmp_head.jpg",
-    "grade": "",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/46298",
-    "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "2026海口马拉松",
-    "province": "海南",
-    "city": "海口",
-    "venue": "琼山区 日月广场",
-    "race_date": "2026-12-27",
-    "reg_open": null,
-    "reg_close": "2026-12-10",
-    "fee": null,
-    "distances": [
-      "全程",
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/83246/logo-01M5PV390A0SGJHRZMCJEJRKK5.jpg",
-    "grade": "C（属地办赛）",
-    "summary": "提示：起跑时间从7:00调整为7:30",
-    "official_url": "https://zuicool.com/event/83246",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "2026湖南江永半程马拉松",
-    "province": "湖南",
-    "city": "永州",
-    "venue": "江永县 三千文化广场",
-    "race_date": "2026-12-27",
-    "reg_open": null,
-    "reg_close": "2026-12-21",
-    "fee": 80,
-    "distances": [
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/33167/logo-01M9CEG33PVDFX53C8DETFDKJ2.jpg",
-    "grade": "C（属地办赛）",
-    "summary": "完赛即获本地特色江永香柚一箱哦～",
-    "official_url": "https://zuicool.com/event/33167",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "2026漳州华安土楼半程马拉松",
-    "province": "福建",
-    "city": "漳州",
-    "venue": "华安县",
-    "race_date": "2026-12-27",
-    "reg_open": null,
-    "reg_close": null,
-    "fee": null,
-    "distances": [
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "https://zc3-op.bkt.zuicool.com/poster_tmp_head.jpg",
-    "grade": "C（属地办赛）",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/93888",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "2026爱徒野成都“冬季恋歌”为爱奔跑",
-    "province": "四川",
-    "city": "成都",
-    "venue": "武侯区 天府一街188号桂溪公园西区2号",
-    "race_date": "2026-12-27",
-    "reg_open": null,
-    "reg_close": "2026-12-17",
-    "fee": null,
-    "distances": [
-      "路跑"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/47641/logo-01KZ45Q0W181WCF79WVPKRP6DB.jpg",
-    "grade": "",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/47641",
-    "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "2026玉林马拉松",
-    "province": "广西",
-    "city": "玉林",
-    "venue": "玉州区 市政广场",
-    "race_date": "2026-12-27",
-    "reg_open": null,
-    "reg_close": "2026-12-05",
-    "fee": null,
-    "distances": [
-      "全程",
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/58057/logo-01M5E8AA6XGE5B29ZRX7Y775D7.jpg",
-    "grade": "A",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/58057",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "2026福州马拉松",
-    "province": "福建",
-    "city": "福州",
-    "venue": "鼓楼区 五一广场",
-    "race_date": "2026-12-27",
-    "reg_open": "2026-09-10",
-    "reg_close": "2026-09-19",
-    "fee": 200,
-    "distances": [
-      "全程",
-      "半程"
-    ],
-    "ballot": true,
-    "poster": "https://s.pro.zuicool.com/events/76249/logo-01M1K8TTRQ7WB1ZGXGSQZF34N6.jpg",
-    "grade": "A",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/76249",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "2026虎门半程马拉松",
-    "province": "广东",
-    "city": "东莞",
-    "venue": "虎门镇虎门公园（东门）",
-    "race_date": "2026-12-27",
-    "reg_open": "2026-10-15",
-    "reg_close": "2026-11-16",
-    "fee": 168,
-    "distances": [
-      "半程"
-    ],
-    "ballot": true,
-    "poster": "https://s.pro.zuicool.com/events/96969/logo-01M52W1VQAT69H6MD2XSJPZWW7.jpg",
-    "grade": "A",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/96969",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "2026重庆半程马拉松",
-    "province": "重庆",
-    "city": "重庆",
-    "venue": "巴南区 龙洲湾市政广场",
-    "race_date": "2026-12-27",
-    "reg_open": "2026-08-26",
-    "reg_close": "2026-09-24",
-    "fee": null,
-    "distances": [
-      "半程"
-    ],
-    "ballot": true,
-    "poster": "https://s.pro.zuicool.com/events/50510/logo-01M0W84RVR4N5AMSMSWVPZ17G6.jpg",
-    "grade": "A",
-    "summary": "“坡缓路平”的快速赛道，沉浸式领略长江之畔的山水之美！",
-    "official_url": "https://zuicool.com/event/50510",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "2026黄埔马拉松",
-    "province": "广东",
-    "city": "广州",
-    "venue": "黄埔区",
-    "race_date": "2026-12-27",
-    "reg_open": "2026-11-06",
-    "reg_close": "2026-11-16",
-    "fee": null,
-    "distances": [
-      "全程",
-      "半程"
-    ],
-    "ballot": true,
-    "poster": "https://s.pro.zuicool.com/events/58617/logo-01M6QDJ96Q4EFV6RQQMQ5F3W2W.jpg",
-    "grade": "A",
-    "summary": "广州年度收官马拉松！",
-    "official_url": "https://zuicool.com/event/58617",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "Biobor贝欧宝·2026“丽人18”女子10KM（深圳站）",
-    "province": "广东",
-    "city": "深圳",
-    "venue": "南山区 深圳湾海风运动公园",
-    "race_date": "2026-12-27",
-    "reg_open": "2026-11-13",
-    "reg_close": "2026-12-20",
-    "fee": null,
-    "distances": [
-      "10公里"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/70004/logo-01M6NJ8AWQRKWGYD2WZAXCBHG3.jpg",
-    "grade": "",
-    "summary": "",
-    "official_url": "https://zuicool.com/event/70004",
-    "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "“跑遍四川”总决赛·2026年雅安雨城半程马拉松",
-    "province": "四川",
-    "city": "雅安",
-    "venue": "雨城区 仁和路和熊猫大道丁字路口",
-    "race_date": "2026-12-27",
-    "reg_open": null,
-    "reg_close": "2026-11-16",
-    "fee": null,
-    "distances": [
-      "半程"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/86435/logo-01M6DEA6HE16EJ7WH70ZHRDQ6N.jpg",
-    "grade": "A",
-    "summary": "田协A类赛事！年终总决赛，别错过哦！",
-    "official_url": "https://zuicool.com/event/86435",
-    "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
-    "name": "比亚迪汽车海洋 2026 THE COLOR RUN 广州站",
-    "province": "广东",
-    "city": "广州",
-    "venue": "花都区 广州融创乐园正门入口",
-    "race_date": "2026-12-27",
-    "reg_open": null,
-    "reg_close": "2026-12-20",
-    "fee": null,
-    "distances": [
-      "路跑"
-    ],
-    "ballot": false,
-    "poster": "https://s.pro.zuicool.com/events/60217/logo-01M86NEKJXTTW870D006ATM3XV.jpg",
-    "grade": "",
-    "summary": "THE COLOR RUN中国10周年之旅收官战，大湾区的彩粉儿们，冲啊！",
-    "official_url": "https://zuicool.com/event/60217",
-    "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "2026-12-27",
-    "demo": false
-  },
-  {
     "name": "2027\"福羊启岁\"宝华山迎新年10公里欢乐跑",
     "province": "江苏",
     "city": "镇江",
@@ -464,7 +17,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/61684",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -486,7 +39,7 @@
     "summary": "迎新纳福跑+闯关挖朱砂+祈福许愿，亲子新年仪式感拉满！",
     "official_url": "https://zuicool.com/event/58719",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -508,7 +61,7 @@
     "summary": "一年一次在上海F1国际赛车场跑马拉松的机会，别错过哦！",
     "official_url": "https://zuicool.com/event/57754",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -530,7 +83,7 @@
     "summary": "中国大陆最东端的城市新年迎新跑！",
     "official_url": "https://zuicool.com/event/13900",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -552,7 +105,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/53089",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -574,7 +127,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/24263",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -596,7 +149,7 @@
     "summary": "元旦奥森见！",
     "official_url": "https://zuicool.com/event/37076",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -618,7 +171,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/62184",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -640,7 +193,7 @@
     "summary": "大陆海岸最东端·零点跨年跑，赛道焕新，一起打卡海岸风光！",
     "official_url": "https://zuicool.com/event/79744",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -662,7 +215,7 @@
     "summary": "平时只对职业车队开放的越野赛道，首次向全民跑者敞开！",
     "official_url": "https://zuicool.com/event/71325",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -684,7 +237,7 @@
     "summary": "深圳元旦迎新跑，五大会场、八大公园，万人用脚步开启新年！",
     "official_url": "https://zuicool.com/event/72688",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -706,7 +259,7 @@
     "summary": "华南地区首个田协认证女子半马、全国最大规模女子半马！奖牌、参赛包、参赛服夯爆了！",
     "official_url": "https://zuicool.com/event/64432",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -728,7 +281,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/58480",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -750,7 +303,7 @@
     "summary": "一年一次跑上海F1国际赛车场的机会，别错过哦！",
     "official_url": "https://zuicool.com/event/23991",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -772,7 +325,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/81925",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -794,7 +347,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/76829",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -816,7 +369,7 @@
     "summary": "报名就送抓绒帽！一起喜羊羊！",
     "official_url": "https://zuicool.com/event/10956",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -838,7 +391,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/39896",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -860,7 +413,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/15368",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -882,7 +435,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/37493",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -904,7 +457,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/15387",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -926,7 +479,7 @@
     "summary": "全国唯一！跑过中国+缅甸两国！",
     "official_url": "https://zuicool.com/event/21905",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -948,7 +501,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/45161",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -970,7 +523,7 @@
     "summary": "海丝之路，山海之约！你跑过的，是石狮最精华的城市画卷。",
     "official_url": "https://zuicool.com/event/37017",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -992,7 +545,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/60915",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1014,7 +567,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/85393",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1036,7 +589,7 @@
     "summary": "延期提示：从2026年11月22日延期至2027年1月3日举办",
     "official_url": "https://zuicool.com/event/16673",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1058,7 +611,7 @@
     "summary": "跑步+助农！每人送5斤橙子！",
     "official_url": "https://zuicool.com/event/36753",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1080,7 +633,7 @@
     "summary": "提示：因故延期，具体举办时间另行通知。",
     "official_url": "https://zuicool.com/event/53681",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1102,7 +655,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/44859",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1124,7 +677,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/74045",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1146,7 +699,7 @@
     "summary": "提示：因故延期，具体举办时间另行通知",
     "official_url": "https://zuicool.com/event/10294",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1168,7 +721,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/53067",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1190,7 +743,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/19253",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1212,7 +765,7 @@
     "summary": "双赛合一！创造你的纪录！",
     "official_url": "https://zuicool.com/event/32635",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1234,7 +787,7 @@
     "summary": "延长报名，不抽签了",
     "official_url": "https://zuicool.com/event/76811",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1256,7 +809,7 @@
     "summary": "世界白金标赛事，全国TOP级绝美赛道，跑一次就上瘾，等你来打卡！",
     "official_url": "https://zuicool.com/event/86038",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1278,7 +831,7 @@
     "summary": "一次“左手咖啡右手茶”的浪漫奔赴",
     "official_url": "https://zuicool.com/event/31314",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1300,7 +853,7 @@
     "summary": "新年第一跑，就跑东澳岛！",
     "official_url": "https://zuicool.com/event/97531",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1322,7 +875,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/87902",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1340,11 +893,11 @@
     ],
     "ballot": true,
     "poster": "https://s.pro.zuicool.com/events/32373/logo-01M19QNPCTN3W8C44YFD4TP47D.png",
-    "grade": "",
+    "grade": "A",
     "summary": "",
     "official_url": "https://zuicool.com/event/32373",
-    "source": "最酷",
-    "updated_at": "2026-12-27",
+    "source": "最酷 + 中国马拉松（田协官方）",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1366,7 +919,7 @@
     "summary": "注：活动路线为老山智慧赛道，单圈距离4公里。",
     "official_url": "https://zuicool.com/event/95344",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1388,7 +941,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/39137",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1410,7 +963,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/55190",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1432,7 +985,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/93352",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1454,7 +1007,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/90789",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1476,7 +1029,7 @@
     "summary": "迎接新年，奔跑枣庄！",
     "official_url": "https://zuicool.com/event/18554",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1498,7 +1051,7 @@
     "summary": "在天河森林赛道奔跑！",
     "official_url": "https://zuicool.com/event/33265",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1520,7 +1073,7 @@
     "summary": "暖冬之约，川内首跑！",
     "official_url": "https://zuicool.com/event/58261",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1542,7 +1095,7 @@
     "summary": "亚洲魔鬼马拉松赛道，桥隧比较高，挑战难度较大！",
     "official_url": "https://zuicool.com/event/68638",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1564,7 +1117,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/11904",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1586,7 +1139,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/78094",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1608,7 +1161,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/30475",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1630,7 +1183,7 @@
     "summary": "拿国际认证急救员证书！掌握常见急症的判断及处理方式，学会高效的CPR操作及AED的使用",
     "official_url": "https://zuicool.com/event/34158",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1652,7 +1205,7 @@
     "summary": "奥森迎新，新春纳福！送软壳加绒马甲！",
     "official_url": "https://zuicool.com/event/12334",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1674,7 +1227,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/18949",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1696,7 +1249,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/24108",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1718,7 +1271,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/52710",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1740,7 +1293,7 @@
     "summary": "冬跑逐风，步步锐进！",
     "official_url": "https://zuicool.com/event/66764",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1762,7 +1315,7 @@
     "summary": "中国田径协会主办！2027苏州首场，太仓唯一一场国家级路跑赛事，太仓诚意十足。",
     "official_url": "https://zuicool.com/event/79113",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1784,7 +1337,7 @@
     "summary": "元宵辞旧，逐光启新！",
     "official_url": "https://zuicool.com/event/75100",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1806,7 +1359,7 @@
     "summary": "长春一年一度冬季冰雪跑盛会！十周年跑！",
     "official_url": "https://zuicool.com/event/30317",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1828,7 +1381,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/62057",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1850,7 +1403,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/41042",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1872,7 +1425,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/83081",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1894,7 +1447,7 @@
     "summary": "跑李白故里、游诗意江油",
     "official_url": "https://zuicool.com/event/77160",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1916,7 +1469,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/53893",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1938,7 +1491,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/54691",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1960,7 +1513,7 @@
     "summary": "国内唯二白金标半马之一，国内最快半马赛道之一",
     "official_url": "https://zuicool.com/event/28600",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -1982,7 +1535,7 @@
     "summary": "正月开跑，广东只此一场！",
     "official_url": "https://zuicool.com/event/98166",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2004,7 +1557,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/63554",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2027,7 +1580,7 @@
     "summary": "龙行山水千重翠，四海共赴一城春！",
     "official_url": "https://zuicool.com/event/38416",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2049,7 +1602,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/41936",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2071,7 +1624,7 @@
     "summary": "世界马拉松大满贯之一",
     "official_url": "https://zuicool.com/event/38023",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2093,7 +1646,7 @@
     "summary": "世界马拉松大满贯之一",
     "official_url": "https://zuicool.com/event/90796",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2115,7 +1668,7 @@
     "summary": "“南京草莓马拉松”，实现草莓自由！",
     "official_url": "https://zuicool.com/event/55812",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2137,7 +1690,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/14103",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2159,7 +1712,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/93174",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2181,7 +1734,7 @@
     "summary": "太湖9号公路滨湖段，浪漫女子跑！",
     "official_url": "https://zuicool.com/event/76116",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2189,7 +1742,7 @@
     "name": "2027自贡恐龙半程马拉松",
     "province": "四川",
     "city": "自贡",
-    "venue": "自贡市",
+    "venue": "大安区 青龙湖体育公园青龙湖广场",
     "race_date": "2027-03-07",
     "reg_open": null,
     "reg_close": null,
@@ -2198,12 +1751,12 @@
       "半程"
     ],
     "ballot": false,
-    "poster": "https://zc3-op.bkt.zuicool.com/poster_tmp_head.jpg",
+    "poster": "https://s.pro.zuicool.com/events/46664/logo-01MAVP2ZZRCZ5JSYH15M17B5PG.png",
     "grade": "",
     "summary": "",
     "official_url": "https://zuicool.com/event/46664",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2225,7 +1778,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/12061",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2247,7 +1800,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/52439",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2269,7 +1822,7 @@
     "summary": "一路繁花，奔赴新程！",
     "official_url": "https://zuicool.com/event/67432",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2291,7 +1844,7 @@
     "summary": "新赛季，从南方出发！3.7，广深双城齐跑！",
     "official_url": "https://zuicool.com/event/27360",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2313,7 +1866,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/98192",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2335,7 +1888,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/70310",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2357,7 +1910,7 @@
     "summary": "全球白金标女子马拉松！拿Baccarat完赛水晶杯！女性赛事行业标杆！",
     "official_url": "https://zuicool.com/event/78686",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2379,7 +1932,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/99557",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2401,7 +1954,7 @@
     "summary": "春风赴约，印启十年！",
     "official_url": "https://zuicool.com/event/66254",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2423,7 +1976,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/21203",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2445,7 +1998,7 @@
     "summary": "湖北醉美油菜花马拉松！",
     "official_url": "https://zuicool.com/event/73466",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2467,7 +2020,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/18612",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2489,7 +2042,7 @@
     "summary": "延期提示：从2026年12月13日延期至2027年3月14日",
     "official_url": "https://zuicool.com/event/35270",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2511,7 +2064,7 @@
     "summary": "奔跑上海中央！",
     "official_url": "https://zuicool.com/event/47388",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2533,7 +2086,7 @@
     "summary": "有机会直通2027宁海越野挑战赛",
     "official_url": "https://zuicool.com/event/71104",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2555,7 +2108,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/14722",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2577,7 +2130,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/66890",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2599,7 +2152,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/33711",
     "source": "最酷 + 中国马拉松（田协官方）",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2621,7 +2174,7 @@
     "summary": "国内口碑和人气双爆棚的马拉松之一！",
     "official_url": "https://zuicool.com/event/79117",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2643,7 +2196,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/38281",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2665,7 +2218,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/16483",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2687,7 +2240,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/61581",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2709,7 +2262,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/33179",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2731,7 +2284,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/61459",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2753,7 +2306,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/23917",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2775,7 +2328,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/35447",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2797,7 +2350,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/18337",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2819,7 +2372,7 @@
     "summary": "十届有约，“桃”醉奉化！浙江醉美桃花马拉松！",
     "official_url": "https://zuicool.com/event/58481",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2841,7 +2394,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/96380",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2863,7 +2416,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/43134",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2885,7 +2438,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/74630",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2907,7 +2460,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/12643",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2929,7 +2482,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/18731",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2951,7 +2504,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/42475",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2973,7 +2526,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/73552",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -2995,7 +2548,7 @@
     "summary": "目前国内报名门槛最高的半马之一！",
     "official_url": "https://zuicool.com/event/65495",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3017,7 +2570,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/20207",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3039,7 +2592,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/89919",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3061,7 +2614,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/34138",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3083,7 +2636,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/95530",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3105,7 +2658,7 @@
     "summary": "白金标赛事！严肃跑者PB天堂！亚洲最快马拉松赛道之一！",
     "official_url": "https://zuicool.com/event/88532",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3127,7 +2680,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/53054",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3149,7 +2702,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/10526",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3171,7 +2724,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/42751",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3193,7 +2746,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/73122",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3215,7 +2768,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/85612",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3237,7 +2790,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/51540",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3259,7 +2812,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/41761",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3281,7 +2834,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/36465",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3303,7 +2856,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/99549",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3325,7 +2878,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/34718",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3347,7 +2900,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/68588",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3369,7 +2922,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/68644",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3391,7 +2944,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/53452",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3413,7 +2966,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/48608",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3435,7 +2988,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/19704",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3457,7 +3010,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/44105",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3479,7 +3032,7 @@
     "summary": "直升机领航起跑！长三角地区唯一的航空主题马拉松！",
     "official_url": "https://zuicool.com/event/39418",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3501,7 +3054,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/78088",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3523,7 +3076,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/70630",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3545,7 +3098,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/19840",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3567,7 +3120,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/58876",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3575,7 +3128,7 @@
     "name": "2027鹰潭龙虎山马拉松",
     "province": "江西",
     "city": "鹰潭",
-    "venue": "鹰潭市",
+    "venue": "贵溪市 龙虎山游客中心",
     "race_date": "2027-03-28",
     "reg_open": null,
     "reg_close": null,
@@ -3584,12 +3137,12 @@
       "全程"
     ],
     "ballot": false,
-    "poster": "https://zc3-op.bkt.zuicool.com/poster_tmp_head.jpg",
+    "poster": "https://s.pro.zuicool.com/events/51365/logo-01MATWG2ZPFYQXWAEEYNVRHCKS.jpg",
     "grade": "",
     "summary": "",
     "official_url": "https://zuicool.com/event/51365",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3611,7 +3164,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/17085",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3633,7 +3186,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/78735",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3655,7 +3208,7 @@
     "summary": "喜迎50周年！纪念属性拉满！",
     "official_url": "https://zuicool.com/event/96008",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3677,7 +3230,7 @@
     "summary": "打卡世界著名的时尚之都",
     "official_url": "https://zuicool.com/event/48953",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3699,7 +3252,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/72577",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3721,7 +3274,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/78549",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3743,7 +3296,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/50941",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3765,7 +3318,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/98580",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3787,7 +3340,7 @@
     "summary": "奔跑运河岸，邂逅古城美！",
     "official_url": "https://zuicool.com/event/11611",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3809,7 +3362,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/95514",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3831,7 +3384,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/61101",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3853,7 +3406,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/84983",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3875,7 +3428,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/31217",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3897,7 +3450,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/57685",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3919,7 +3472,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/26975",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3941,7 +3494,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/63031",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3963,7 +3516,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/75014",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -3985,8 +3538,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/30493",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4007,8 +3560,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/75897",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4029,8 +3582,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/15703",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4051,8 +3604,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/26786",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4073,8 +3626,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/62768",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4095,8 +3648,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/37850",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4117,8 +3670,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/23806",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4139,8 +3692,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/13498",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4161,8 +3714,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/89051",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4183,8 +3736,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/26959",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4205,8 +3758,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/63734",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4227,8 +3780,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/97975",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4249,7 +3802,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/45759",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -4271,7 +3824,7 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/57618",
     "source": "最酷",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "detail_checked": "2026-12-27",
     "demo": false
   },
@@ -4293,8 +3846,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/82736",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4309,14 +3862,14 @@
     "distances": [
       "全程"
     ],
-    "ballot": false,
+    "ballot": true,
     "poster": "https://s.pro.zuicool.com/events/95996/logo-01KWRKZ67E83D9PV769FCN0EWT.jpg",
     "grade": "",
     "summary": "直通大满贯！",
     "official_url": "https://zuicool.com/event/95996",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4337,8 +3890,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/62232",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4359,8 +3912,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/39905",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4381,8 +3934,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/60053",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4403,8 +3956,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/50243",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4425,8 +3978,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/93006",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4447,8 +4000,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/79944",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4469,8 +4022,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/65423",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4491,8 +4044,8 @@
     "summary": "世界金标赛事！跑游捷克首都！绝美赛道！",
     "official_url": "https://zuicool.com/event/19671",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4513,8 +4066,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/72667",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4535,8 +4088,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/87958",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4557,8 +4110,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/69853",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4579,8 +4132,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/45210",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4601,8 +4154,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/15907",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4611,7 +4164,7 @@
     "city": "北京",
     "venue": "延庆区 北京世园国际旅游度假区1号门内主舞台旁",
     "race_date": "2027-05-15",
-    "reg_open": null,
+    "reg_open": "2026-09-15",
     "reg_close": "2027-03-01",
     "fee": null,
     "distances": [
@@ -4623,8 +4176,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/14449",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4645,8 +4198,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/97227",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4667,8 +4220,8 @@
     "summary": "极限挑战！需攀爬5164级长城台阶，你敢挑战吗？",
     "official_url": "https://zuicool.com/event/43037",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4689,8 +4242,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/24978",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4711,8 +4264,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/31970",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4733,8 +4286,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/99175",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4755,8 +4308,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/78054",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4777,8 +4330,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/56081",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4799,8 +4352,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/82867",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4821,8 +4374,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/77707",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4843,8 +4396,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/34180",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4859,14 +4412,14 @@
     "distances": [
       "全程"
     ],
-    "ballot": false,
+    "ballot": true,
     "poster": "https://s.pro.zuicool.com/events/31591/logo-01KW155NMF34WS7QKFGJ9QR9C7.jpg",
     "grade": "",
     "summary": "2027年将正式成为世界马拉松大满贯第八个成员赛事",
     "official_url": "https://zuicool.com/event/31591",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4887,8 +4440,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/48815",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4909,8 +4462,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/75945",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4931,8 +4484,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/17729",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4953,8 +4506,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/61714",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4975,8 +4528,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/59713",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -4997,8 +4550,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/75778",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5019,8 +4572,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/59691",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5041,8 +4594,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/85679",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5063,8 +4616,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/43416",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5085,8 +4638,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/51400",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5107,8 +4660,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/32262",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5129,8 +4682,8 @@
     "summary": "长白之夏，森氧绿肺！",
     "official_url": "https://zuicool.com/event/31833",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5151,8 +4704,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/90121",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5173,8 +4726,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/23435",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5195,8 +4748,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/40197",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5217,8 +4770,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/16894",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5239,8 +4792,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/45837",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5261,8 +4814,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/89561",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5283,8 +4836,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/92192",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5305,8 +4858,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/52668",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5327,8 +4880,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/81830",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5349,8 +4902,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/44612",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5371,8 +4924,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/94207",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5393,8 +4946,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/14743",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5415,8 +4968,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/53977",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5437,8 +4990,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/39779",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5459,8 +5012,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/31783",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5481,8 +5034,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/79956",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5503,8 +5056,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/32416",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5525,8 +5078,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/15631",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5547,8 +5100,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/31476",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5569,8 +5122,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/74290",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5591,8 +5144,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/28719",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5613,8 +5166,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/97367",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5635,8 +5188,8 @@
     "summary": "直通大满贯！",
     "official_url": "https://zuicool.com/event/57468",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5657,8 +5210,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/92236",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5679,8 +5232,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/93713",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5701,8 +5254,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/72102",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5723,8 +5276,8 @@
     "summary": "直通大满贯！",
     "official_url": "https://zuicool.com/event/13732",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5745,8 +5298,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/66770",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5767,8 +5320,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/46550",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5789,8 +5342,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/39884",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5811,8 +5364,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/22926",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5833,8 +5386,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/48728",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5855,8 +5408,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/44725",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5877,8 +5430,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/64568",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5899,8 +5452,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/80273",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5921,8 +5474,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/95430",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5943,8 +5496,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/24761",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5965,8 +5518,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/20102",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -5987,8 +5540,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/22747",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6009,8 +5562,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/91025",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6031,8 +5584,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/15929",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6053,8 +5606,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/58983",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6075,8 +5628,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/63596",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6097,8 +5650,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/90014",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6119,8 +5672,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/35885",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6141,8 +5694,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/87559",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6163,8 +5716,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/82852",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6185,8 +5738,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/26265",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6207,8 +5760,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/11462",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6229,8 +5782,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/38142",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6251,8 +5804,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/98649",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6273,8 +5826,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/51557",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6295,8 +5848,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/81546",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6317,8 +5870,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/23846",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6339,8 +5892,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/72808",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6361,8 +5914,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/15107",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6383,8 +5936,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/93686",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6405,8 +5958,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/31005",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6427,8 +5980,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/15971",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6449,8 +6002,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/91104",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6471,8 +6024,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/54388",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6493,8 +6046,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/57131",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6515,8 +6068,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/86172",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6537,8 +6090,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/36300",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6559,8 +6112,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/23367",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6581,8 +6134,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/29294",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6603,8 +6156,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/28760",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6625,8 +6178,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/33655",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6647,8 +6200,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/59340",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6669,8 +6222,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/68646",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6691,8 +6244,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/97257",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6713,8 +6266,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/57611",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6735,8 +6288,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/53322",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6757,8 +6310,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/27209",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6779,8 +6332,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/47970",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6801,8 +6354,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/76411",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6823,8 +6376,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/13142",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6845,8 +6398,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/14389",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6867,8 +6420,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/80604",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6889,8 +6442,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/38811",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6911,8 +6464,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/12115",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6933,8 +6486,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/97791",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6955,8 +6508,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/14790",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6977,8 +6530,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/85907",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -6999,8 +6552,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/13803",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7021,8 +6574,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/56406",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7043,8 +6596,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/30193",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7065,8 +6618,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/13642",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7087,8 +6640,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/22644",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7109,8 +6662,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/23268",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7131,8 +6684,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/14873",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7153,8 +6706,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/63787",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7175,8 +6728,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/73072",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7197,8 +6750,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/53359",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7219,8 +6772,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/76689",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7241,8 +6794,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/68294",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7263,8 +6816,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/44795",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7285,8 +6838,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/97552",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7307,8 +6860,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/24089",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7329,8 +6882,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/35378",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   },
   {
@@ -7351,8 +6904,8 @@
     "summary": "",
     "official_url": "https://zuicool.com/event/99242",
     "source": "最酷",
-    "updated_at": "2026-12-27",
-    "detail_checked": "",
+    "updated_at": "2026-12-28",
+    "detail_checked": "2026-12-28",
     "demo": false
   }
 ]
